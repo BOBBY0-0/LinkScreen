@@ -1,0 +1,16 @@
+{
+  "version": "5.0.0",
+  "versionCode": 6,
+  "releasedAt": "2026-12-29",
+  "notes": "Production release with custom Windows installer, dark DPI-aware system tray flyout, caller number privacy toggle, redesigned Android Home screen, and release-signed APK.",
+  "windows": {
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.0.0/LinkScreen-Setup.exe",
+    "sha256": "0613FA309AEBD3184EA85C56A945D85A1C6BBE6EE997BAA28FFCBF3191E66384",
+    "sizeBytes": 64797742
+  },
+  "android": {
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.0.0/LinkScreen.apk",
+    "sha256": "5A88620F91BC570FE53D6797F6792E24175BEED7DB5CF0493F7C2E47FB2CA15A",
+    "sizeBytes": 17128063
+  }
+}
