@@ -1,16 +1,16 @@
 {
-  "version": "5.1.1",
-  "versionCode": 9,
-  "releasedAt": "2026-12-29",
-  "notes": "• Added dynamic version display and live Latest / Update status badge in both Windows and Android Settings.\n• Added manual Check Updates button.\n• Includes built-in in-app updater and SHA-256 verification.",
+  "version": "5.1.4",
+  "versionCode": 12,
+  "releasedAt": "2027-01-02",
+  "notes": "• Update both apps, then tap Connect on your phone to start a session. Existing pairings are retained.\n• See the connected PC in the ongoing Android notification and disconnect from there.\n• Keep files and controls available over Wi-Fi while Wireless debugging is off. Mirroring can reconnect when it returns during an active session.\n• Pair new devices with Find My PC and matching symbols.",
   "windows": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.1/LinkScreen-Setup.exe",
-    "sha256": "04D114C7FBB697792AF2FF6357A885C19F1F409CD423A345624888D8A3D7270E",
-    "sizeBytes": 64818474
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.4/LinkScreen-Setup.exe",
+    "sha256": "F082BB87EEBBEACDE2C99F72E5470454B2E8303339FC8AB819F725D9BFE26C23",
+    "sizeBytes": 64804478
   },
   "android": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.1/LinkScreen.apk",
-    "sha256": "630F9649EE29FBC1FE92DD89F02C326C37CB1DB97BDAC731042D6E179BA902E9",
-    "sizeBytes": 17144528
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.4/LinkScreen.apk",
+    "sha256": "ABBCFF923A200FC16B5DDB8CDCB7A4AE47833724A4FAAC7B7DBADF57937B3FAD",
+    "sizeBytes": 17144438
   }
 }

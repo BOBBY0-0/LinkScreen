@@ -9,7 +9,7 @@
 Screen mirroring, standalone Android apps, two-way Quick Share file transfers, live gallery browsing, synced notifications, phone calls, clipboard sync, and remote PC controls — all running directly over your home network with no cloud servers, no subscriptions, and no internet data required.
 
 <p>
-  <img src="https://img.shields.io/badge/Version-v5.1.1-22C55E?style=flat-square" alt="Version v5.1.1" />
+  <img src="https://img.shields.io/badge/Version-v5.1.4-22C55E?style=flat-square" alt="Version v5.1.4" />
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-18181B?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/Android-8.0%2B-18181B?style=flat-square&logo=android&logoColor=3DDC84" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Local%20Wi--Fi-mTLS%20Encrypted-27272A?style=flat-square" alt="mTLS Encrypted Local Wi-Fi" />
@@ -17,7 +17,9 @@ Screen mirroring, standalone Android apps, two-way Quick Share file transfers, l
 
 <br />
 
-## ⬇ Download LinkScreen v5.1.1
+## ⬇ Download LinkScreen v5.1.4
+
+> **Update both apps to v5.1.4.** Keep your existing pairing. Open LinkScreen on your phone and tap **Connect** to start each session.
 
 <table>
   <tr>
@@ -42,9 +44,9 @@ Screen mirroring, standalone Android apps, two-way Quick Share file transfers, l
 
 <p>
   <sub>
-    <a href="https://github.com/BOBBY0-0/LinkScreen/releases/tag/v5.1.1">View Release Notes</a>
+    <a href="https://github.com/BOBBY0-0/LinkScreen/releases/tag/v5.1.4">View Release Notes</a>
     &nbsp;•&nbsp;
-    <a href="#checksums-v511">SHA-256 Checksums</a>
+    <a href="#checksums-v514">SHA-256 Checksums</a>
     &nbsp;•&nbsp;
     <a href="#installing-on-android-google-play-protect-notice">Play Protect Install Guide</a>
   </sub>
@@ -121,7 +123,7 @@ LinkScreen turns your Windows PC and Android phone into a single connected works
 | **Gallery** | Top tab → `Gallery` | Browse cached phone photos, inspect them in the lightbox, monitor cache size, and clear cache. |
 | **Files (Quick Share)** | Top tab → `Files` | Drag-and-drop or add multiple files/APKs, choose your PC receive folder, open Recent Transfers to retry failed/partial batches, or toggle **Phone Folders** to browse phone storage. |
 | **Calls** | Top tab → `Calls` | Dialer keypad, Contacts / Recents / Missed lists, incoming call controls, mute, loudspeaker, and DTMF keypad. |
-| **Controls** | Top tab → `Controls` | Pairing code generator, Browser Extension Setup Wizard (`Chrome`, `Brave`, `Opera`), and granular remote PC control permissions (media, volume, clipboard, lock/sleep, monitor, power). |
+| **Controls** | Top tab → `Controls` | Browser Extension Setup Wizard (`Chrome`, `Brave`, `Opera`), and granular remote PC control permissions (media, volume, clipboard, lock/sleep, monitor, power). |
 | **Settings** | Top tab → `Settings` | **Application** (*Always on top*, *Start with Windows*, *Minimize to system tray*), **Alerts & sounds** (separate Windows pop-up and sound toggles for notifications and calls, *Show caller numbers*, *24-hour clock*), **Mirror window** tuning, **Devices**, and **About** (live version, `✓ Latest` badge, *Check Updates*, *Replay Intro*). |
 | **System Tray Flyout** | Right-click the LinkScreen tray icon | Quick status card, *Open LinkScreen*, *Quick Share*, *Mirror Phone*, *Reconnect*, *Pair New Phone*, *Settings*, *Disconnect*, and *Quit LinkScreen*. |
 
@@ -132,7 +134,7 @@ LinkScreen turns your Windows PC and Android phone into a single connected works
 | **Home** | Launch screen | View live connection stage (*Finding your PC…* → *Securing connection…* → *Connected*), PC name & IP, and tap **Connect**, **Disconnect**, **Quick Share**, **Controls**, or **Settings**. |
 | **Quick Share** | Home → `Quick Share` | Pick photos, videos, documents, or APKs to send, browse incoming stacked-card previews with swipe gestures, choose specific files from a batch, track live progress/speed/ETA, and retry/resend from transfer history. |
 | **PC Controls** | Home → `Controls` | Live media controls, session-only browser player volume, PC system volume, and permitted quick actions (Lock, Sleep, Monitor, Restart/Shutdown). |
-| **Settings** | Home → `Settings` | Toggle auto-reconnect, clipboard sync, background service, theme, Wireless Debugging/battery shortcuts, replay setup guide, troubleshooting, and **Version** (tap to check for updates). |
+| **Settings** | Home → `Settings` | Manage auto-reconnect, clipboard sync, theme, Wireless Debugging/battery shortcuts, replay setup guide, troubleshooting, and **Version** (tap to check for updates). |
 | **Share Menu** | Android *Share* sheet → `Send to PC Clipboard` | One-tap sharing of text or images straight to your PC clipboard. |
 | **Wireless Debugging Gate** | Shown automatically when disabled | Step-by-step instructions to enable Developer Options and Wireless Debugging, while still keeping Quick Share and PC controls usable over Wi-Fi. |
 
@@ -142,13 +144,13 @@ LinkScreen turns your Windows PC and Android phone into a single connected works
 
 LinkScreen uses two complementary local-network channels so each feature stays fast, private, and reliable:
 
-1. **Encrypted Companion Channel (mTLS over local Wi-Fi — ports `27193`–`27196`):**
-   Used for device pairing, Quick Share file transfers, remote PC controls, browser media sync, clipboard sync, and call companion actions (loudspeaker toggle and DTMF). Devices authenticate using pinned X.509 certificates stored locally — never leaving your PC or phone.
+1. **Encrypted companion channel over local Wi-Fi**
+   Discovery uses UDP `27194`. Pairing and controls use TCP `27193`, and Quick Share uses TCP `27196`. LinkScreen authenticates the paired devices with pinned certificates over mutual TLS.
    - Quick Share streams files directly in **64 KB chunks** using 64-bit file sizes, checking destination disk space before accepting and cleaning up incomplete files if cancelled or disconnected.
 2. **Wireless Debugging Channel (ADB & `scrcpy`):**
    Used for low-latency screen mirroring, standalone Android app windows, gallery browsing, phone storage browsing, reading contacts/recents/calls, and mirroring live notifications without requiring a rooted phone or USB cable.
 3. **Browser Media Companion (`v5.3.1`):**
-   A lightweight local extension for **Google Chrome**, **Brave**, and **Opera** authenticated with a local per-PC token over loopback (`127.0.0.1`). It powers YouTube Shorts / Instagram Reels navigation, video seeking, fullscreen toggling, and session-only tab volume.
+   A lightweight local extension for **Google Chrome**, **Brave**, and **Opera** authenticated with a local per-PC token over loopback (`127.0.0.1:27195`). It powers YouTube Shorts / Instagram Reels navigation, video seeking, fullscreen toggling, and session-only tab volume.
 4. **In-App Updates (GitHub Releases + `version.json`):**
    Both apps check `version.json` over HTTPS on launch. Downloads are allowed only from GitHub's HTTPS release hosts and are checked against the published **SHA-256** digest before installation.
 
@@ -208,27 +210,28 @@ If you prefer leaving Play Protect turned on the entire time, enable **USB Debug
 adb install -r LinkScreen.apk
 ```
 
-*Note: If you previously installed an older debug-signed build of LinkScreen, uninstall it once before installing `v5.1.1`.*
+*For existing release-signed installations, install the update in place to keep your data. Older debug builds may use a different signing certificate. Back up your data before removing a debug build.*
 
 ---
 
 ## First-Time Setup Checklist
 
 1. Install **LinkScreen** on both your Windows PC and Android phone and connect both to the **same Wi-Fi network**.
-2. On Android, complete the guided onboarding permissions (**Notifications**, **Notification Access**, **Unrestricted Battery**, and **Wireless Debugging**).
-3. On Windows, open **LinkScreen** → follow the intro guide (or go to **Controls**) to pair your phone once.
-4. *(Optional)* In Windows **Controls**, run the **Browser Extension Setup Wizard** to connect **Chrome**, **Brave**, or **Opera** for YouTube/Reels and session-only tab volume control.
+2. Open LinkScreen on both devices. On the phone, allow connection notifications. If you need to pair, tap **Find My PC**, compare the symbols, confirm on your phone and choose **Allow** on Windows.
+3. Tap **Connect** on your phone. The ongoing notification names the PC and includes **Disconnect**. Switching apps keeps the session active. Dismissing or blocking the notification ends LinkScreen access.
+4. For mirroring, enable **Wireless debugging** on Android. If needed, select **Pair Wireless debugging** on Windows and use the temporary code from Android. With auto-reconnect enabled, turning debugging back on during an active session restores mirroring access once the phone is reachable. Wi-Fi file sharing and PC controls can stay available while debugging is off.
+5. *(Optional)* In Windows **Controls**, run the **Browser Extension Setup Wizard** to connect **Chrome**, **Brave**, or **Opera** for YouTube/Reels and session-only tab volume control.
 
 ---
 
-## Checksums (v5.1.1)
+## Checksums (v5.1.4)
 
 Verify downloads before installing:
 
 | File | Size | SHA-256 |
 | --- | ---: | --- |
-| `LinkScreen-Setup.exe` | `64,818,474` bytes (61.8 MB) | `04D114C7FBB697792AF2FF6357A885C19F1F409CD423A345624888D8A3D7270E` |
-| `LinkScreen.apk` | `17,144,528` bytes (16.4 MB) | `630F9649EE29FBC1FE92DD89F02C326C37CB1DB97BDAC731042D6E179BA902E9` |
+| `LinkScreen-Setup.exe` | `64,804,478` bytes (61.8 MB) | `F082BB87EEBBEACDE2C99F72E5470454B2E8303339FC8AB819F725D9BFE26C23` |
+| `LinkScreen.apk` | `17,144,438` bytes (16.4 MB) | `ABBCFF923A200FC16B5DDB8CDCB7A4AE47833724A4FAAC7B7DBADF57937B3FAD` |
 
 **Android Release Signing Certificate (`CN=LinkScreen`):**
 - SHA-256: `39:34:FA:70:F9:9A:6C:C9:14:5C:1A:EE:55:71:17:5E:39:9D:9B:29:57:A5:7D:CA:5F:66:35:6A:E2:EB:BB:F8`
