@@ -85,13 +85,13 @@ Android requires permission for the **exact app that opens the APK** (for exampl
 
 <p>
   <a href="https://github.com/BOBBY0-0/LinkScreen/releases/latest/download/LinkScreen.apk">
-    <img src="btn-android-apk.svg" width="328" height="68" alt="Download LinkScreen.apk for Android 8+ (v5.1.7, 16.4 MB)">
+    <img src="btn-android-apk.svg" width="328" height="68" alt="Download LinkScreen.apk for Android 8+ (v5.1.8, 16.4 MB)">
   </a>
 </p>
 
 <sub>
-  <strong>Official v5.1.7 SHA-256:</strong>
-  <code>0C2A0E54E0FA7808A93CFDC05AE6D0C0D0204717591F9358BC69BAD7F8F5102A</code>
+  <strong>Official v5.1.8 SHA-256:</strong>
+  <code>ED3BCD5ABADD7375AAF5E33548995255CE3DE4D8ADD6B89BE03EC8D05A544374</code>
 </sub>
 
 ---
@@ -138,7 +138,7 @@ Now that LinkScreen is installed on both devices, head back to the main guide to
 <details>
 <summary><strong>It says "App not installed"</strong></summary>
 
-- Make sure the APK finished downloading completely (`17,144,443 bytes` for v5.1.7).
+- Make sure the APK finished downloading completely (`17,160,832 bytes` for v5.1.8).
 - Check that your phone has enough free storage and is running **Android 8 or newer**.
 - If you previously installed a different unofficial build of LinkScreen with a different signature, back up what you need, uninstall the old copy, and install the official GitHub APK.
 
