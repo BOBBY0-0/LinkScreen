@@ -1,16 +1,16 @@
 {
-  "version": "5.1.8",
-  "versionCode": 16,
+  "version": "5.1.9",
+  "versionCode": 17,
   "releasedAt": "2027-01-02",
-  "notes": "• Live background update checks on both Windows and Android (every 2 minutes — no restart needed).\n• Choose your PC picker on Android when 2+ laptops are open on the same Wi-Fi.\n• Windows Settings now shows each paired phone's real name with its own Forget button instead of Forget All Devices.\n• Includes QR Code + 6-Digit Code pairing, silent update relaunch fix, and smooth Connecting mirroring… spinner.",
+  "notes": "• The 6-Digit Code Wireless debugging tab now auto-fills your connected phone's IP address — just type the port and 6-digit code.\n• Direct connect also accepts just the port when connected over Wi-Fi.\n• Keeps QR Code pairing, live background update checks, PC picker, per-device Forget buttons, and silent update relaunch.",
   "windows": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.8/LinkScreen-Setup.exe",
-    "sha256": "768E0A8B5C9AB845E1776D5066B378F1AD45F4C87073DFD1D57D3D362D85A243",
-    "sizeBytes": 64871880
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.9/LinkScreen-Setup.exe",
+    "sha256": "BA458DB3255CFE8F723A3C58E4094C632F494BA5BF14AAB3A9A816F556DB832D",
+    "sizeBytes": 64866028
   },
   "android": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.8/LinkScreen.apk",
-    "sha256": "ED3BCD5ABADD7375AAF5E33548995255CE3DE4D8ADD6B89BE03EC8D05A544374",
-    "sizeBytes": 17160832
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.9/LinkScreen.apk",
+    "sha256": "FDDD73D0F57DE9BF6CCA474CB6CE84C6845A48DA7C09CCF743A17D5D8AC9E7CE",
+    "sizeBytes": 17160833
   }
 }
