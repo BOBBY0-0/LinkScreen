@@ -21,7 +21,7 @@
 
 <p align="center">
   <sub>
-    <strong>v5.1.5</strong> &nbsp;·&nbsp;
+    <strong>v5.1.6</strong> &nbsp;·&nbsp;
     Windows 10/11 (64-bit) &amp; Android 8+ &nbsp;·&nbsp;
     100% Local Wi-Fi &nbsp;·&nbsp;
     Zero Telemetry
@@ -110,10 +110,8 @@ You only need to pair **once**. Both apps remember each other afterward.
 2. On your phone, tap **Let's Go**. On **Quick Setup**, allow **Notifications** (required so Android can show which PC is connected and give you a Disconnect button).
    - *Optional permissions:* **Notification Sync** lets your PC see phone notifications. **Stay Awake** helps keep background Wi-Fi steady. **Wireless debugging** is only for mirroring. You can skip any of these for now.
 3. Tap **Find My PC** on Android.
-4. Wait a moment for the request to appear on Windows.
-5. **Compare the symbols on both screens** in exact order. If anything doesn't match, cancel immediately. *(There is no PIN to type.)*
-6. Tap **They match** on Android and click **Allow** on Windows within **60 seconds**.
-7. Tap **Finish Setup** if shown.
+4. Click **Allow** when your phone appears inside LinkScreen on Windows.
+5. LinkScreen **connects automatically** right after you click Allow! *(No PIN or symbol matching required.)*
 
 Seeing **Disconnected** right after pairing is completely normal — it just means your devices trust each other and are waiting for you to start a session.
 
@@ -215,7 +213,7 @@ Check the exact prompt title and follow our **[Android Installation Guide](docs/
 <details>
 <summary><strong>Paired, but keeps disconnecting in the background</strong></summary>
 
-- Update both Windows and Android to the latest version (**v5.1.5**).
+- Update both Windows and Android to the latest version (**v5.1.6**).
 - On Android, make sure **Notifications** and the **Background connection** category are allowed for LinkScreen.
 - On **Samsung Galaxy** phones: **App info → Battery → Unrestricted**, and add LinkScreen to **Never auto sleeping apps** under *Device care → Battery → Background usage limits*.
 - Reopen LinkScreen on your phone and tap **Connect to PC** again. You usually don't need to forget your PC.
@@ -245,7 +243,7 @@ See **[Latest Release Notes](https://github.com/BOBBY0-0/LinkScreen/releases/lat
 ## Verify Your Download
 
 <details>
-<summary><strong>Official v5.1.5 SHA-256 checksums</strong></summary>
+<summary><strong>Official v5.1.6 SHA-256 checksums</strong></summary>
 
 In PowerShell inside your `Downloads` folder:
 
@@ -256,8 +254,8 @@ Get-FileHash .\LinkScreen.apk -Algorithm SHA256
 
 | File | Size | SHA-256 |
 | :--- | ---: | :--- |
-| **`LinkScreen-Setup.exe`** | 64,822,768 bytes | `CB2E66A3634F0AF7F3599CD478CD47DF55E3BAA0E32D6FE641373842E38B7FF2` |
-| **`LinkScreen.apk`** | 17,144,440 bytes | `9A9F1E2C285E0D3ADA00BAC0392D3771F5F98A0253DD8D902B804ABA4CCD81F1` |
+| **`LinkScreen-Setup.exe`** | 64,807,110 bytes | `7A3E15BE9B87A8C5CDDB698BC45AAEA1AFC94BB0764A58C12319D6EB5ABC0FD3` |
+| **`LinkScreen.apk`** | 17,144,446 bytes | `E5E08B76D54209D7DEE7DC2E4CFC1AE4D1C69491804F66A1D658730C30346662` |
 
 Compare every character. If a value doesn't match, delete the file and re-download from official GitHub Releases.
 

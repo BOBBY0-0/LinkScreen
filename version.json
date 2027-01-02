@@ -1,16 +1,16 @@
 {
-  "version": "5.1.5",
-  "versionCode": 13,
+  "version": "5.1.6",
+  "versionCode": 14,
   "releasedAt": "2027-01-02",
-  "notes": "• Fixed fresh-device Wireless debugging discovery (Android MulticastLock + longer timeout, Windows cold ADB mDNS warmup).\n• Replaced confusing \"Mirroring paused\" status on Android with clear Wi-Fi connected & mirroring setup instructions.\n• Made Pair Wireless debugging the primary action on new PCs so mirroring setup is unmistakable.\n• Preserved all existing charger/toggle recovery and security fixes. Update both Windows and Android inside the app.",
+  "notes": "• Simple 1-tap pairing is back: tap Find My PC on Android and click Allow on Windows (no symbol matching).\n• Auto-connects immediately right after you click Allow (no extra Connect tap).\n• Added a direct Open Wireless debugging button on Android and auto-opens Pair Wireless debugging once on brand-new PCs.\n• Keeps encrypted certificate pinning and the charger / Wireless debugging toggle fix intact.",
   "windows": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.5/LinkScreen-Setup.exe",
-    "sha256": "CB2E66A3634F0AF7F3599CD478CD47DF55E3BAA0E32D6FE641373842E38B7FF2",
-    "sizeBytes": 64822768
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.6/LinkScreen-Setup.exe",
+    "sha256": "7A3E15BE9B87A8C5CDDB698BC45AAEA1AFC94BB0764A58C12319D6EB5ABC0FD3",
+    "sizeBytes": 64807110
   },
   "android": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.5/LinkScreen.apk",
-    "sha256": "9A9F1E2C285E0D3ADA00BAC0392D3771F5F98A0253DD8D902B804ABA4CCD81F1",
-    "sizeBytes": 17144440
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.6/LinkScreen.apk",
+    "sha256": "E5E08B76D54209D7DEE7DC2E4CFC1AE4D1C69491804F66A1D658730C30346662",
+    "sizeBytes": 17144446
   }
 }
