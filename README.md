@@ -21,7 +21,7 @@
 
 <p align="center">
   <sub>
-    <strong>v5.1.9</strong> &nbsp;·&nbsp;
+    <strong>v5.1.10</strong> &nbsp;·&nbsp;
     Windows 10/11 (64-bit) &amp; Android 8+ &nbsp;·&nbsp;
     100% Local Wi-Fi &nbsp;·&nbsp;
     Zero Telemetry
@@ -213,7 +213,7 @@ Check the exact prompt title and follow our **[Android Installation Guide](docs/
 <details>
 <summary><strong>Paired, but keeps disconnecting in the background</strong></summary>
 
-- Update both Windows and Android to the latest version (**v5.1.9**).
+- Update both Windows and Android to the latest version (**v5.1.10**).
 - On Android, make sure **Notifications** and the **Background connection** category are allowed for LinkScreen.
 - On **Samsung Galaxy** phones: **App info → Battery → Unrestricted**, and add LinkScreen to **Never auto sleeping apps** under *Device care → Battery → Background usage limits*.
 - Reopen LinkScreen on your phone and tap **Connect to PC** again. You usually don't need to forget your PC.
@@ -243,7 +243,7 @@ See **[Latest Release Notes](https://github.com/BOBBY0-0/LinkScreen/releases/lat
 ## Verify Your Download
 
 <details>
-<summary><strong>Official v5.1.9 SHA-256 checksums</strong></summary>
+<summary><strong>Official v5.1.10 SHA-256 checksums</strong></summary>
 
 In PowerShell inside your `Downloads` folder:
 
@@ -254,8 +254,8 @@ Get-FileHash .\LinkScreen.apk -Algorithm SHA256
 
 | File | Size | SHA-256 |
 | :--- | ---: | :--- |
-| **`LinkScreen-Setup.exe`** | 64,866,028 bytes | `BA458DB3255CFE8F723A3C58E4094C632F494BA5BF14AAB3A9A816F556DB832D` |
-| **`LinkScreen.apk`** | 17,160,833 bytes | `FDDD73D0F57DE9BF6CCA474CB6CE84C6845A48DA7C09CCF743A17D5D8AC9E7CE` |
+| **`LinkScreen-Setup.exe`** | 64,832,022 bytes | `980541714836310B54DF88855A387B9A328DCF2FAC949B82E05F0814EE884131` |
+| **`LinkScreen.apk`** | 17,160,821 bytes | `B879FC18951859AD723B37E6152E9E0D5FCA6B3B28936CC86095F180EFD76B15` |
 
 Compare every character. If a value doesn't match, delete the file and re-download from official GitHub Releases.
 

@@ -1,16 +1,16 @@
 {
-  "version": "5.1.9",
-  "versionCode": 17,
+  "version": "5.1.10",
+  "versionCode": 18,
   "releasedAt": "2027-01-02",
-  "notes": "• The 6-Digit Code Wireless debugging tab now auto-fills your connected phone's IP address — just type the port and 6-digit code.\n• Direct connect also accepts just the port when connected over Wi-Fi.\n• Keeps QR Code pairing, live background update checks, PC picker, per-device Forget buttons, and silent update relaunch.",
+  "notes": "• Fixes the missing 'QRCoder' crash permanently by removing the external QRCoder.dll file and building QR code generation directly into LinkScreen.\n• QR Code and 6-Digit Code Wireless debugging pairing now both work reliably on every PC with no extra DLL needed.\n• Keeps auto-filled phone IP, live background update checks, PC picker, per-device Forget buttons, and silent update relaunch.",
   "windows": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.9/LinkScreen-Setup.exe",
-    "sha256": "BA458DB3255CFE8F723A3C58E4094C632F494BA5BF14AAB3A9A816F556DB832D",
-    "sizeBytes": 64866028
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.10/LinkScreen-Setup.exe",
+    "sha256": "980541714836310B54DF88855A387B9A328DCF2FAC949B82E05F0814EE884131",
+    "sizeBytes": 64832022
   },
   "android": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.9/LinkScreen.apk",
-    "sha256": "FDDD73D0F57DE9BF6CCA474CB6CE84C6845A48DA7C09CCF743A17D5D8AC9E7CE",
-    "sizeBytes": 17160833
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.10/LinkScreen.apk",
+    "sha256": "B879FC18951859AD723B37E6152E9E0D5FCA6B3B28936CC86095F180EFD76B15",
+    "sizeBytes": 17160821
   }
 }
