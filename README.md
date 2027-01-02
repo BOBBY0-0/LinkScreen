@@ -21,7 +21,7 @@
 
 <p align="center">
   <sub>
-    <strong>v5.1.10</strong> &nbsp;·&nbsp;
+    <strong>v5.1.11</strong> &nbsp;·&nbsp;
     Windows 10/11 (64-bit) &amp; Android 8+ &nbsp;·&nbsp;
     100% Local Wi-Fi &nbsp;·&nbsp;
     Zero Telemetry
@@ -129,7 +129,7 @@ Whenever you want to use LinkScreen:
 
 **Good to know:**
 - **Switching apps is fine** — LinkScreen stays active in the background.
-- **Keep the connection notification on** — blocking or swiping it away ends PC access immediately.
+- **Keep notifications enabled** — swiping the notification away keeps your session active and re-shows it. Use **Disconnect** (or disable notifications) to end access.
 - **Ending a session** — tap **Disconnect** on the phone or notification. To stop trusting a PC completely, use **Forget**.
 - **Waiting for ADB?** You can still send files and use PC controls over Wi-Fi even when mirroring is off.
 
@@ -213,7 +213,7 @@ Check the exact prompt title and follow our **[Android Installation Guide](docs/
 <details>
 <summary><strong>Paired, but keeps disconnecting in the background</strong></summary>
 
-- Update both Windows and Android to the latest version (**v5.1.10**).
+- Update both Windows and Android to the latest version (**v5.1.11**).
 - On Android, make sure **Notifications** and the **Background connection** category are allowed for LinkScreen.
 - On **Samsung Galaxy** phones: **App info → Battery → Unrestricted**, and add LinkScreen to **Never auto sleeping apps** under *Device care → Battery → Background usage limits*.
 - Reopen LinkScreen on your phone and tap **Connect to PC** again. You usually don't need to forget your PC.
@@ -243,7 +243,7 @@ See **[Latest Release Notes](https://github.com/BOBBY0-0/LinkScreen/releases/lat
 ## Verify Your Download
 
 <details>
-<summary><strong>Official v5.1.10 SHA-256 checksums</strong></summary>
+<summary><strong>Official v5.1.11 SHA-256 checksums</strong></summary>
 
 In PowerShell inside your `Downloads` folder:
 
@@ -254,8 +254,8 @@ Get-FileHash .\LinkScreen.apk -Algorithm SHA256
 
 | File | Size | SHA-256 |
 | :--- | ---: | :--- |
-| **`LinkScreen-Setup.exe`** | 64,832,022 bytes | `980541714836310B54DF88855A387B9A328DCF2FAC949B82E05F0814EE884131` |
-| **`LinkScreen.apk`** | 17,160,821 bytes | `B879FC18951859AD723B37E6152E9E0D5FCA6B3B28936CC86095F180EFD76B15` |
+| **`LinkScreen-Setup.exe`** | 64,821,702 bytes | `8BB0C4784569AFE1E390955D2F6F296E45353660DE73C3C8C86DFA2BCFA25B13` |
+| **`LinkScreen.apk`** | 17,160,823 bytes | `3548624FB6F4ADAC4D29B398C05AAED48B5313E06A31CFF3B2746E30EF0EEA22` |
 
 Compare every character. If a value doesn't match, delete the file and re-download from official GitHub Releases.
 

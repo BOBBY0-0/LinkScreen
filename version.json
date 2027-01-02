@@ -1,16 +1,16 @@
 {
-  "version": "5.1.10",
-  "versionCode": 18,
+  "version": "5.1.11",
+  "versionCode": 19,
   "releasedAt": "2027-01-02",
-  "notes": "• Fixes the missing 'QRCoder' crash permanently by removing the external QRCoder.dll file and building QR code generation directly into LinkScreen.\n• QR Code and 6-Digit Code Wireless debugging pairing now both work reliably on every PC with no extra DLL needed.\n• Keeps auto-filled phone IP, live background update checks, PC picker, per-device Forget buttons, and silent update relaunch.",
+  "notes": "• Swiping away the LinkScreen notification no longer disconnects your phone — it automatically reappears until you tap Disconnect.\n• Fixes random automatic disconnects on Vivo and Samsung phones by removing the 3-second main-thread timeout and 30-second give-up cutoff while Auto-reconnect is enabled.\n• Tightens Wi-Fi heartbeat cadence and guards against transient OEM notification errors.",
   "windows": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.10/LinkScreen-Setup.exe",
-    "sha256": "980541714836310B54DF88855A387B9A328DCF2FAC949B82E05F0814EE884131",
-    "sizeBytes": 64832022
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.11/LinkScreen-Setup.exe",
+    "sha256": "8BB0C4784569AFE1E390955D2F6F296E45353660DE73C3C8C86DFA2BCFA25B13",
+    "sizeBytes": 64821702
   },
   "android": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.10/LinkScreen.apk",
-    "sha256": "B879FC18951859AD723B37E6152E9E0D5FCA6B3B28936CC86095F180EFD76B15",
-    "sizeBytes": 17160821
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.11/LinkScreen.apk",
+    "sha256": "3548624FB6F4ADAC4D29B398C05AAED48B5313E06A31CFF3B2746E30EF0EEA22",
+    "sizeBytes": 17160823
   }
 }
