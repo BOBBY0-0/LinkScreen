@@ -1,16 +1,16 @@
 {
-  "version": "5.1.6",
-  "versionCode": 14,
+  "version": "5.1.7",
+  "versionCode": 15,
   "releasedAt": "2027-01-02",
-  "notes": "• Simple 1-tap pairing is back: tap Find My PC on Android and click Allow on Windows (no symbol matching).\n• Auto-connects immediately right after you click Allow (no extra Connect tap).\n• Added a direct Open Wireless debugging button on Android and auto-opens Pair Wireless debugging once on brand-new PCs.\n• Keeps encrypted certificate pinning and the charger / Wireless debugging toggle fix intact.",
+  "notes": "• Fixed Windows in-app update relaunch (both installer silent relaunch and encoded launcher).\n• Added Scan QR Code pairing alongside 6-Digit Code inside Pair Wireless debugging.\n• Added smooth Connecting mirroring… loading state on Android so already-paired phones stop flashing Open Wireless debugging.\n• Polished onboarding copy & older-PC update hint message.",
   "windows": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.6/LinkScreen-Setup.exe",
-    "sha256": "7A3E15BE9B87A8C5CDDB698BC45AAEA1AFC94BB0764A58C12319D6EB5ABC0FD3",
-    "sizeBytes": 64807110
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.7/LinkScreen-Setup.exe",
+    "sha256": "4A4BA70D3588E11099D94A46BC0C39990D828788BC61780B6FB3A5DC9581371E",
+    "sizeBytes": 64845207
   },
   "android": {
-    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.6/LinkScreen.apk",
-    "sha256": "E5E08B76D54209D7DEE7DC2E4CFC1AE4D1C69491804F66A1D658730C30346662",
-    "sizeBytes": 17144446
+    "url": "https://github.com/BOBBY0-0/LinkScreen/releases/download/v5.1.7/LinkScreen.apk",
+    "sha256": "0C2A0E54E0FA7808A93CFDC05AE6D0C0D0204717591F9358BC69BAD7F8F5102A",
+    "sizeBytes": 17144443
   }
 }
