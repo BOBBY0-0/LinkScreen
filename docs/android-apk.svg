@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 58" width="284" height="58" role="img" aria-label="Download Android APK. Latest version  ·  LinkScreen.apk">
+  <rect width="284" height="58" rx="12" fill="#126148"/>
+  <g fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 15v19m-8-8 8 8 8-8M17 36v6h24v-6"/>
+    <path d="M259 20v13m-5-5 5 5 5-5M252 38h14"/>
+  </g>
+  <g fill="white" font-family="Arial,Helvetica,sans-serif">
+    <text x="55" y="26" font-size="16" font-weight="700">Download Android APK</text>
+    <text x="55" y="44" font-size="12.5">Latest version  ·  LinkScreen.apk</text>
+  </g>
+</svg>

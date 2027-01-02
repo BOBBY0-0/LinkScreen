@@ -1,245 +1,273 @@
-<div align="center">
-
-<img src="docs/screenshots/linkscreen-icon.png" alt="LinkScreen Logo" width="96" height="96" />
+<p align="center"><img src="docs/screenshots/linkscreen-icon.png" width="76" height="76" alt=""></p>
 
 # LinkScreen
 
-**A private, local Wi-Fi bridge between your Windows PC and Android phone.**
+Send files between your Android phone and Windows PC over your home Wi-Fi. You can also control music on the PC or open your phone screen in a window.
 
-Screen mirroring, standalone Android apps, two-way Quick Share file transfers, live gallery browsing, synced notifications, phone calls, clipboard sync, and remote PC controls — all running directly over your home network with no cloud servers, no subscriptions, and no internet data required.
+**First time here?** Install the app on both devices. Open this page on your PC for the blue button and on your phone for the green one.
 
-<p>
-  <img src="https://img.shields.io/badge/Version-v5.1.4-22C55E?style=flat-square" alt="Version v5.1.4" />
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-18181B?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
-  <img src="https://img.shields.io/badge/Android-8.0%2B-18181B?style=flat-square&logo=android&logoColor=3DDC84" alt="Android 8.0+" />
-  <img src="https://img.shields.io/badge/Local%20Wi--Fi-mTLS%20Encrypted-27272A?style=flat-square" alt="mTLS Encrypted Local Wi-Fi" />
-</p>
+[![Download LinkScreen for Windows, 64-bit installer](docs/windows.svg)](https://github.com/BOBBY0-0/LinkScreen/releases/latest/download/LinkScreen-Setup.exe)
 
-<br />
+[![Android installation guide and download](docs/android-guide.svg)](#install-on-android)
 
-## ⬇ Download LinkScreen v5.1.4
+**Already installed?** [Pair your devices](#pair-your-devices) · [Connect again](#connect-from-your-phone) · [Send a file](#send-a-file) · [Mirror the phone](#mirror-your-phone) · [Get help](#troubleshooting)
 
-> **Update both apps to v5.1.4.** Keep your existing pairing. Open LinkScreen on your phone and tap **Connect** to start each session.
+## Before you start
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h3>⬇ Windows Desktop App</h3>
-      <a href="https://github.com/BOBBY0-0/LinkScreen/releases/latest/download/LinkScreen-Setup.exe">
-        <img src="https://img.shields.io/badge/⬇_Download_LinkScreen--Setup.exe-61.8_MB-F5F5F5?style=for-the-badge&labelColor=18181B" alt="Download Windows Installer" />
-      </a>
-      <br />
-      <sub>Self-contained x64 installer • No .NET install needed • Windows 10 / 11</sub>
-    </td>
-    <td align="center" width="50%">
-      <h3>⬇ Android Companion App</h3>
-      <a href="https://github.com/BOBBY0-0/LinkScreen/releases/latest/download/LinkScreen.apk">
-        <img src="https://img.shields.io/badge/⬇_Download_LinkScreen.apk-16.4_MB-22C55E?style=for-the-badge&labelColor=18181B" alt="Download Android APK" />
-      </a>
-      <br />
-      <sub>Release-signed APK • Android 8.0 or newer • Built-in updater</sub>
-    </td>
-  </tr>
-</table>
+- **PC** — Windows 10 or 11, 64-bit (x64).
+- **Phone** — Android 8 or newer. Mirroring over Wi-Fi needs Android 11 or newer with Wireless debugging.
+- **Network** — Connect both to the same trusted home network. A PC plugged into the same router with an Ethernet cable can work too. Guest Wi-Fi may keep devices apart.
 
-<p>
-  <sub>
-    <a href="https://github.com/BOBBY0-0/LinkScreen/releases/tag/v5.1.4">View Release Notes</a>
-    &nbsp;•&nbsp;
-    <a href="#checksums-v514">SHA-256 Checksums</a>
-    &nbsp;•&nbsp;
-    <a href="#installing-on-android-google-play-protect-notice">Play Protect Install Guide</a>
-  </sub>
-</p>
+**Only want files?** Skip Developer options and Wireless debugging. You can send files and use PC controls over the encrypted Wi-Fi connection.
 
-> **Distribution note:** This repository hosts official binary releases, documentation, and the update manifest (`version.json`) only. Source code is kept private.
+## Install on Windows
 
-</div>
+1. On the PC, click **Download for Windows** above. Open **File Explorer → Downloads** and look for `LinkScreen-Setup.exe`.
+2. Confirm you downloaded it from **BOBBY0-0/LinkScreen** on GitHub. This Windows installer is unsigned. If Windows or your security software blocks it, stop and [check the download](#check-your-download). Ask your administrator if the PC is managed.
+3. Double-click the installer. Choose the suggested location and click **Install**. Finish setup and launch **LinkScreen**.
+4. If Windows asks for firewall access, allow it only on a trusted **Private** network. Leave **Public** unchecked.
+5. Leave LinkScreen running. If you see the welcome guide, you can choose **Do later** and follow this page. The browser extension is optional.
 
----
+Can't see the window? Look beside the clock, click the small **^** to show hidden icons, then right-click LinkScreen and choose **Open LinkScreen**.
 
-## Screenshots
+## Install on Android
 
-<table>
-  <tr>
-    <td align="center" width="66%">
-      <img src="docs/screenshots/windows-settings.png" alt="LinkScreen Windows App" width="100%" />
-      <br /><sub><strong>Windows Desktop</strong> — Sidebar rail, live notifications, and organized Settings</sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="docs/screenshots/android-home.jpg" alt="LinkScreen Android Home Screen" width="220" />
-      <br /><sub><strong>Android Companion</strong> — Home dashboard with live connection state</sub>
-    </td>
-  </tr>
-</table>
+**Read these steps first.** The green download button is at the end of this section. An **APK** is an Android installation file. This one comes from GitHub, outside Google Play.
 
-<table align="center">
-  <tr>
-    <td align="center" width="60%">
-      <img src="docs/screenshots/windows-file-transfer.png" alt="LinkScreen File Transfer" width="100%" />
-      <br /><sub><strong>Quick Share & Phone Storage</strong> — Send any file, APK, or media folder locally</sub>
-    </td>
-    <td align="center" width="40%">
-      <img src="docs/screenshots/browser-integration.png" alt="Browser Extension Integration" width="100%" />
-      <br /><sub><strong>Browser Media Companion</strong> — Guided setup for Chrome, Brave & Opera</sub>
-    </td>
-  </tr>
-</table>
+1. **Download on your phone.** Use the button below these instructions. The file should be named `LinkScreen.apk`. Only continue if you chose this download yourself and trust its source.
+2. **Open the file.** In your browser, open the menu and tap **Downloads**. Or open **Files** (called **My Files** on Samsung), go to **Downloads** and tap the APK once.
+3. **Read the exact message.** If you see the normal **Install** prompt, continue to step 4. If Android asks for permission or shows a warning, match the message to the examples below first.
+4. **Install and open.** Check the app name is **LinkScreen**. Tap **Install**, wait for **App installed**, then tap **Open**. If you tapped **Done**, find LinkScreen in your apps.
+5. **Restore the previous permission.** If you allowed your browser or file manager to install apps just for this download, turn that permission back off. You can still use LinkScreen afterward.
 
----
+### Android asks to allow this source
 
-## What LinkScreen Does
+**Look for** “Your phone isn't allowed to install unknown apps from this source” or a similar message with a **Settings** button.
 
-LinkScreen turns your Windows PC and Android phone into a single connected workspace over local Wi-Fi. Everything stays between your own two devices — no accounts, no external relays, and no internet usage for mirroring, file transfers, notifications, or controls.
+This permission belongs to the app that opened the file. Opening it in Chrome and opening it in My Files can lead to different settings.
 
-### Features at a Glance
+1. Tap **Settings** on that prompt. Confirm the name at the top matches the browser or file manager you just used.
+2. If you trust the download, turn on **Allow from this source**. Samsung may call it **Allow permission**. Give this permission only to that one app.
+3. Tap the back arrow. If the installer doesn't return, open the same APK again from the same app.
+4. After installing, open **Settings**, search for **Install unknown apps**, choose the same app and turn the switch back off if you enabled it for LinkScreen. Do this even if you cancel the installation.
 
-- **Low-Latency Screen Mirroring & Audio** — Mirror your phone screen inside a dedicated window powered by `scrcpy` with configurable resolution, FPS, bitrate, codec (H.264 / H.265), audio forwarding, and optional borderless / always-on-top modes.
-- **Standalone Android Apps** — Open individual phone apps in their own sized PC windows. Closing an app window on Windows cleanly stops the Android app and clears its card from Recent Apps (protected system apps and LinkScreen itself are never touched).
-- **Two-Way Quick Share File Transfer** — Send and receive photos, videos, documents, ZIP/RAR archives, APKs, and any other file type over mutual-TLS encrypted local Wi-Fi. Streamed in 64 KB chunks with no artificial file-size limit, destination free-space checking, real transfer speed and ETA, cancellation, and smart retry / *Send again* history.
-- **Built-In Phone Storage Browser** — Browse `/storage/emulated/0/` directly from Windows (with expandable Quick Folders) to pull files from your phone to your PC.
-- **Live Gallery** — Browse your phone's photos on Windows with persistent thumbnail caching, quick cache-size tracking, a one-click clear-cache button, and a full lightbox viewer.
-- **Phone Calls on Windows** — Place calls from the dialer, search contacts and Recents / Missed calls, answer or decline incoming calls with a dedicated classic ringtone, toggle mute, switch phone loudspeaker on/off, and send DTMF keypad tones. Includes a **Show caller numbers** privacy toggle (OFF by default) that hides phone numbers for saved contacts while still showing unknown numbers.
-- **Live Notification Mirroring & Sync** — View phone notifications in a filterable sidebar (`All`, `Messages`, `Calls`, `Apps`), copy detected verification codes quickly, and control native Windows pop-ups and sounds independently for app alerts and calls. Accepting an incoming call or clicking a Windows call pop-up takes you straight to the Calls tab.
-- **Two-Way Clipboard Sync** — Copy text or images on either device and paste them on the other seamlessly. Includes EXIF orientation correction for camera photos copied from Android Gallery.
-- **Remote PC Controls from Your Phone** — Control PC system volume, play/pause/skip media, seek YouTube videos, navigate YouTube Shorts and Instagram Reels, toggle fullscreen, and optionally trigger Lock, Sleep, Monitor Off/Wake, Restart, or Shutdown (sensitive power controls are OFF by default).
-- **Browser Media Companion (Chrome, Brave & Opera)** — Bundled local extension (`v5.3.1`) with an interactive 6-step setup wizard — free, no Chrome Web Store needed. Tab volume changes are session-only so closing or reloading a tab never leaves your browser volume stuck.
-- **Custom System Tray Flyout & Background Toast** — A dark monochrome tray popup anchored directly to your tray icon (works on the taskbar, inside the hidden-icons overflow panel, and across DPI scales / multi-monitor setups), plus a clickable dark toast when minimizing to the tray.
-- **Optional Start with Windows & Single-Instance Restore** — Opt-in during installation or in Settings (unchecked by default). Launches silently to the tray with no window flash; clicking any shortcut while already running brings the existing window forward.
-- **Built-In In-App Auto-Updater** — Both Windows and Android check `version.json` on launch (and on demand in Settings), show your live version status (`✓ Latest`, `Update available`, or `Offline`), download updates directly inside the app, verify SHA-256 checksums, and install cleanly.
+<img src="docs/screenshots/install-source.png" width="348" alt="Samsung Install unknown apps page for Chrome, showing the Allow permission switch on and Android's risk warning.">
 
----
+*Example with Chrome on Samsung. This shows the allowed state. The switch goes off again after a one-time install.*
 
-## Where Every Feature Lives
+On Pixel phones the path is **Settings → Apps → Special app access → Install unknown apps**. [Google's instructions for allowing and removing access](https://support.google.com/pixelphone/answer/7391672?hl=en)
 
-### Windows Desktop App
+### Samsung says Auto Blocker stopped installation
 
-| Area | Location | What You Can Do |
-| --- | --- | --- |
-| **Device Rail** *(left sidebar)* | Always visible when connected | View live phone name, IP, battery, storage, ringer mode, and **Open Mirror** button. |
-| **Notifications Sidebar** *(left panel)* | Below the Device Rail | Filter live alerts (`All`, `Messages`, `Calls`, `Apps`), dismiss individual items, or clear all. |
-| **Overview** | Top tab → `Overview` | Connection status, hero phone preview, quick connect/disconnect, and feature availability when Wireless Debugging is off. |
-| **Apps** | Top tab → `Apps` | Search and launch installed Android apps in their own Windows windows. |
-| **Gallery** | Top tab → `Gallery` | Browse cached phone photos, inspect them in the lightbox, monitor cache size, and clear cache. |
-| **Files (Quick Share)** | Top tab → `Files` | Drag-and-drop or add multiple files/APKs, choose your PC receive folder, open Recent Transfers to retry failed/partial batches, or toggle **Phone Folders** to browse phone storage. |
-| **Calls** | Top tab → `Calls` | Dialer keypad, Contacts / Recents / Missed lists, incoming call controls, mute, loudspeaker, and DTMF keypad. |
-| **Controls** | Top tab → `Controls` | Browser Extension Setup Wizard (`Chrome`, `Brave`, `Opera`), and granular remote PC control permissions (media, volume, clipboard, lock/sleep, monitor, power). |
-| **Settings** | Top tab → `Settings` | **Application** (*Always on top*, *Start with Windows*, *Minimize to system tray*), **Alerts & sounds** (separate Windows pop-up and sound toggles for notifications and calls, *Show caller numbers*, *24-hour clock*), **Mirror window** tuning, **Devices**, and **About** (live version, `✓ Latest` badge, *Check Updates*, *Replay Intro*). |
-| **System Tray Flyout** | Right-click the LinkScreen tray icon | Quick status card, *Open LinkScreen*, *Quick Share*, *Mirror Phone*, *Reconnect*, *Pair New Phone*, *Settings*, *Disconnect*, and *Quit LinkScreen*. |
+<img src="docs/screenshots/auto-blocker.png" width="348" alt="Auto Blocker entry in Samsung Security and privacy settings.">
 
-### Android Companion App
+On a Galaxy phone, open **Settings → Security and privacy → Auto Blocker** to check whether this is the protection named in your warning. It can stop apps from outside approved stores even when you know where the file came from.
 
-| Screen | Location | What You Can Do |
-| --- | --- | --- |
-| **Home** | Launch screen | View live connection stage (*Finding your PC…* → *Securing connection…* → *Connected*), PC name & IP, and tap **Connect**, **Disconnect**, **Quick Share**, **Controls**, or **Settings**. |
-| **Quick Share** | Home → `Quick Share` | Pick photos, videos, documents, or APKs to send, browse incoming stacked-card previews with swipe gestures, choose specific files from a batch, track live progress/speed/ETA, and retry/resend from transfer history. |
-| **PC Controls** | Home → `Controls` | Live media controls, session-only browser player volume, PC system volume, and permitted quick actions (Lock, Sleep, Monitor, Restart/Shutdown). |
-| **Settings** | Home → `Settings` | Manage auto-reconnect, clipboard sync, theme, Wireless Debugging/battery shortcuts, replay setup guide, troubleshooting, and **Version** (tap to check for updates). |
-| **Share Menu** | Android *Share* sheet → `Send to PC Clipboard` | One-tap sharing of text or images straight to your PC clipboard. |
-| **Wireless Debugging Gate** | Shown automatically when disabled | Step-by-step instructions to enable Developer Options and Wireless Debugging, while still keeping Quick Share and PC controls usable over Wi-Fi. |
+If Auto Blocker is stopping the install, leave it enabled. The browser permission above won't resolve that block. Use an approved distribution channel if one is available, or ask the device administrator or developer for help. [Samsung's Auto Blocker guide](https://www.samsung.com/uk/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/)
 
----
+### Google Play Protect asks to scan
 
-## How LinkScreen Works
+<img src="docs/screenshots/play-protect-scan.png" width="320" alt="Google Play Protect example with App scan recommended for LinkScreen.">
 
-LinkScreen uses two complementary local-network channels so each feature stays fast, private, and reliable:
+**App scan recommended** means Google is offering to check the app. Choose **Scan app** if you agree to send it to Google, then wait for the result. You can also cancel. If a warning or block appears, stop.
 
-1. **Encrypted companion channel over local Wi-Fi**
-   Discovery uses UDP `27194`. Pairing and controls use TCP `27193`, and Quick Share uses TCP `27196`. LinkScreen authenticates the paired devices with pinned certificates over mutual TLS.
-   - Quick Share streams files directly in **64 KB chunks** using 64-bit file sizes, checking destination disk space before accepting and cleaning up incomplete files if cancelled or disconnected.
-2. **Wireless Debugging Channel (ADB & `scrcpy`):**
-   Used for low-latency screen mirroring, standalone Android app windows, gallery browsing, phone storage browsing, reading contacts/recents/calls, and mirroring live notifications without requiring a rooted phone or USB cable.
-3. **Browser Media Companion (`v5.3.1`):**
-   A lightweight local extension for **Google Chrome**, **Brave**, and **Opera** authenticated with a local per-PC token over loopback (`127.0.0.1:27195`). It powers YouTube Shorts / Instagram Reels navigation, video seeking, fullscreen toggling, and session-only tab volume.
-4. **In-App Updates (GitHub Releases + `version.json`):**
-   Both apps check `version.json` over HTTPS on launch. Downloads are allowed only from GitHub's HTTPS release hosts and are checked against the published **SHA-256** digest before installation.
+### Google Play Protect blocks the app
 
-If your phone and PC have no internet connection, local Wi-Fi features continue working normally — update checks simply report *Offline* and stay out of your way.
+<img src="docs/screenshots/play-protect-block.png" width="320" alt="Google Play Protect example with App blocked to protect your device and a warning about sensitive data.">
 
----
+**App blocked to protect your device**, **Harmful app blocked**, or a warning about identity theft or fraud means you should **stop the installation**. Keep Play Protect on. Changing the browser permission won't clear a security block.
 
-## Installing on Windows
+Tell the developer the exact message, Android version and LinkScreen version. Leave out account details, network information and private screenshots. The developer can investigate and request a review. A matching checksum alone cannot establish safety.
 
-1. Download **`LinkScreen-Setup.exe`** from the download button above.
-2. Because the installer is currently **unsigned** (no commercial code-signing certificate), Windows SmartScreen may show *"Windows protected your PC"*. Click **More info → Run anyway**.
-3. Follow the installer wizard:
-   - Installs per-user under `%LOCALAPPDATA%\Programs\LinkScreen` (no administrator prompt required).
-   - **Start LinkScreen when I sign in to Windows** is unchecked by default — enable it only if you want silent background startup.
-   - Upgrades preserve your pairing, certificates, settings, and downloaded files.
-4. Uninstalling via **Settings → Apps → Installed apps** removes binaries, shortcuts, and startup registration while keeping your received files in `Downloads\LinkScreen`.
+*These two Play Protect examples come from an earlier LinkScreen guide. Your phone may show different wording. They don't establish why a specific download was flagged.*
 
----
+[How Google Play Protect works](https://support.google.com/googleplay/answer/2812853?hl=en) · [Google's warning examples and review process](https://developers.google.com/android/play-protect/warning-dev-guidance)
 
-## Installing on Android (Google Play Protect Notice)
+### Ready to install?
 
-> **Important status:** LinkScreen is **not** on the Google Play Store. It has been **submitted to Google Play Protect for review**, and **Google has not approved the app**.
+Use this button on your Android phone. If a work or school policy blocks installation, contact your administrator.
 
-Because LinkScreen is downloaded directly from GitHub/Chrome and declares Android's `BIND_NOTIFICATION_LISTENER_SERVICE` permission (used for instant two-way notification clearing and change pings, similar to Microsoft Phone Link and KDE Connect), **Google Play Protect's Enhanced Fraud Protection** may display one of the two screens below during sideloaded installation — especially in regions like India:
+[![Download the latest LinkScreen.apk for Android](docs/android-apk.svg)](https://github.com/BOBBY0-0/LinkScreen/releases/latest/download/LinkScreen.apk)
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/play-protect-scan.jpg" alt="Google Play Protect App scan recommended" width="240" />
-      <br /><sub><strong>First-time cloud scan prompt</strong><br />Tap <em>Scan app</em> (free) to let Google scan the APK.</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/play-protect-block.jpg" alt="Google Play Protect App blocked to protect your device" width="240" />
-      <br /><sub><strong>Hard-block prompt on browser sideloads</strong><br />Triggered automatically by <code>BIND_NOTIFICATION_LISTENER_SERVICE</code>.</sub>
-    </td>
-  </tr>
-</table>
+After installation, open LinkScreen on both devices.
 
-### Option 1 — Temporarily Pause Play Protect to Install (Phone Only)
+## Pair your devices
 
-Only follow these steps if you downloaded `LinkScreen.apk` directly from this official repository and verified the SHA-256 checksum below:
+**Pairing remembers your PC.** Usually you do this once. The phone will ask separately before starting a session.
 
-1. Open the **Google Play Store** app on your phone.
-2. Tap your **profile picture** in the top-right corner.
-3. Tap **Play Protect** → tap the **Settings (gear) icon** in the top-right corner.
-4. Toggle off **Scan apps with Play Protect** and confirm **Turn off**.
-5. Install the downloaded **`LinkScreen.apk`** (enable *Install unknown apps* if Android prompts you).
-6. **Turn Play Protect back on immediately** in the Play Store once installation finishes so your phone stays protected.
+### First launch on the phone
 
-> *Tip:* If Android later asks you to grant *Allow from this source* for LinkScreen's own in-app updater, you only have to enable it once. All future releases are signed with the same permanent `CN=LinkScreen` certificate and update in place.
+1. Tap **Let's Go**. On **Quick Setup**, check **Same Wi-Fi**.
+2. For **Notifications**, tap **Allow** and accept Android's notification prompt. This lets LinkScreen show which PC has access and gives you a Disconnect button.
+3. Decide which optional features you want. You can leave some rows unfinished and still tap **Next: Connect PC**.
 
-### Option 2 — Install Over ADB from Your PC (No Need to Toggle Play Protect)
+<img src="docs/screenshots/allow-notifications.png" width="348" alt="LinkScreen app settings with Allow notifications turned on.">
 
-If you prefer leaving Play Protect turned on the entire time, enable **USB Debugging** or **Wireless Debugging** on your phone and run:
+**Which permissions do I need?**
+
+- **Notifications** is needed to connect, even for files. If you missed the prompt, open **Settings → Apps → LinkScreen → Notifications**. Allow notifications and leave **Background connection** enabled if categories are shown.
+- **Notification Sync** is optional. It can let your PC read and dismiss other apps' notifications, including private messages. You can skip this for file sharing and mirroring. If Android says **Restricted setting**, leave it off and [read Google's guidance](https://support.google.com/android/answer/12623953?hl=en).
+- **Stay Awake** relates to background battery use. You can start with your normal battery settings.
+- **Wireless Debugging** is for features such as mirroring. You can skip it for now.
+
+### Confirm the same PC on both screens
+
+1. **Windows** — Keep LinkScreen open. If you already see a request you didn't start, decline it.
+2. **Android** — Tap **Find My PC**. Wait for the request to appear on the PC.
+3. **Both screens** — Check the PC identity and compare the symbols in order. If anything differs, cancel. There is no LinkScreen PIN to enter.
+4. **Android** — Tap **They match**. **Windows** — Click **Allow** for that phone. Complete both prompts within about a minute.
+5. **Android** — Tap **Finish Setup** if shown. Seeing **Disconnected** at this point is normal. The devices are paired and waiting for you.
+
+## Connect from your phone
+
+Each time you want to start a new session, run LinkScreen on Windows. On the phone, open LinkScreen and tap **Connect to PC** or **Connect over Wi-Fi**. If Android asked for notification permission, return and tap Connect again.
+
+<img src="docs/screenshots/phone-connect.png" width="310" alt="A paired phone showing Disconnected and the Connect to PC button. The computer details are covered.">
+
+**Check that it worked.** Pull down the notification shade on Android. LinkScreen should show the connected PC and **Disconnect**. On Windows, open **Overview** and look for the connected phone app. If Windows also says **Waiting for ADB**, you can still try a file transfer.
+
+- **Switch apps** normally. The active session can stay connected in the background.
+- **End access** by tapping **Disconnect** on the phone or its ongoing notification. Closing the mirror window or leaving the app can keep Wi-Fi features active.
+- **Come back later** by tapping Connect on the phone again. A remembered PC cannot start a new LinkScreen session by itself.
+- **Stop trusting a PC** with **Forget** if you no longer use it. This removes the saved LinkScreen pairing. Android's separate Wireless debugging pairing has its own settings.
+
+Keep the connection notification visible. Blocking or dismissing it ends LinkScreen access. If Android stops the background service, reopen the phone app and connect again.
+
+## Send a file
+
+Start with a small, non-private file. Use **Quick Share inside LinkScreen** on your connected devices.
+
+**Phone to PC**
+
+1. On the phone, tap **Quick Share**.
+2. Choose **Photos**, **Videos** or **Files**. Select an item and confirm the selection.
+3. Tap **Send 1 File to PC**. The number changes with your selection.
+4. On Windows, check the incoming file name and save location. Click **Accept** for the file you expect.
+5. Open **Files** in LinkScreen to check the transfer history. The default receiving folder is **Downloads → LinkScreen**.
+
+**PC to phone**
+
+1. On Windows, open **Files**. Look for the **Quick Share** area.
+2. Drag a file from File Explorer onto **Drop files to send**.
+3. On your phone, open LinkScreen and check the incoming request. Tap **Accept 1 file** for the file you expect. Decline unexpected requests.
+4. Keep the session connected until the transfer finishes. On Android 10 and newer, look in **Downloads → LinkScreen**. Older phones use the app's downloads folder.
+
+You can also open **Controls** or **PC controls** on the phone to pause or skip music on your computer. Use power controls carefully and save open work first.
+
+## Mirror your phone
+
+**Optional.** Mirroring shows your phone screen in a Windows control window. It uses Android's developer connection, called **ADB**. This gives the computer powerful access independently of LinkScreen. Use it only with your own trusted computer and network.
+
+### Enable Wireless debugging on Android
+
+1. Make sure [LinkScreen is connected](#connect-from-your-phone). On Android 11 or newer, search phone Settings for **Wireless debugging**.
+2. If it's missing, open **Settings → About phone**. On Samsung, open **Software information** too. Tap **Build number** seven times. If asked, verify your screen lock privately on the phone.
+3. Return to Settings and look for **Developer options**, sometimes under **System**.
+4. Turn on **Wireless debugging** only on your trusted Wi-Fi. If Android asks, check the network carefully before allowing it. Tap the words **Wireless debugging** to open the full page.
+
+<img src="docs/screenshots/wireless-debugging.png" width="348" alt="Wireless debugging row on Samsung, with the switch on the right. Tap the text to open pairing options.">
+
+### Pair Android debugging with Windows
+
+If Windows already shows mirroring is ready, skip to step 4.
+
+1. **Windows** — Choose **Pair Wireless debugging** in LinkScreen.
+2. **Android** — On the Wireless debugging page, tap **Pair device with pairing code**. Keep that temporary pop-up open.
+3. **Windows** — Copy the **IP address & port** from that pop-up into the matching field. Use the six digits from the same pop-up for **Android debugging code** and click **Pair Device**. The main settings page can show a different port. Keep the code private.
+4. **Windows** — Once ready, click **Open Control Window** or **Open Mirror**. If the mirror opened automatically, you're ready.
+
+**For next time** — During an active phone-approved session, turning Wireless debugging off can leave files and controls available. When you turn it back on, LinkScreen can find the new port automatically with **LinkScreen → Settings → Auto-reconnect** enabled on your phone. If you ended the session, tap Connect on the phone first.
+
+**When you're finished** — Disconnect in LinkScreen. For separate Android debugging access, turn off Wireless debugging when you no longer need it. To revoke a computer's debugging trust, open **Wireless debugging → Paired devices**, select the computer and tap **Forget**. [Android's official Wireless debugging guide](https://developer.android.com/tools/adb#connect-to-a-device-over-wi-fi)
+
+## Troubleshooting
+
+<details>
+<summary><strong>The APK won't install</strong></summary>
+
+Read the title of the message before changing anything.
+
+- [Android asks for permission for this source](#android-asks-to-allow-this-source)
+- [Samsung Auto Blocker stopped installation](#samsung-says-auto-blocker-stopped-installation)
+- [Play Protect wants a scan](#google-play-protect-asks-to-scan)
+- [Play Protect blocked the app](#google-play-protect-blocks-the-app)
+
+If you only see **App not installed**, check free storage, Android version and whether the download completed. If an update conflicts with an existing installation, keep your current app and data. Check that both releases came from the same publisher before asking for help.
+
+</details>
+
+<details>
+<summary><strong>Find My PC keeps searching</strong></summary>
+
+Make sure Windows LinkScreen is running. Check both devices are on the same home network. Avoid guest Wi-Fi and networks that isolate devices. Confirm LinkScreen is allowed through the Windows firewall on your trusted private network. Return to **Find My PC** if the request expired.
+
+For network administrators, LinkScreen uses UDP 27194 for discovery, TCP 27193 for app control and TCP 27196 for files. Keep these local. No router port forwarding is needed.
+
+</details>
+
+<details>
+<summary><strong>Paired, but disconnected or repeatedly connecting</strong></summary>
+
+1. Use the latest LinkScreen on both devices. Open the Windows app.
+2. On Android, check that LinkScreen notifications and the **Background connection** category are allowed.
+3. Tap **Connect to PC** or **Connect over Wi-Fi** on the phone. Keep both devices on the same network.
+4. If switching apps ends the session, check whether Android stopped LinkScreen or the ongoing notification was dismissed. Reopen the app and reconnect. You usually won't need to forget the PC.
+
+</details>
+
+<details>
+<summary><strong>Files work, but the mirror says Waiting for ADB</strong></summary>
+
+Your Wi-Fi link is working. Check **Wireless debugging** on the phone and leave the devices on the same network. Allow a short time for discovery after turning it back on.
+
+If Android no longer lists the PC under **Paired devices**, or Windows reports that Android declined access, [pair Wireless debugging](#pair-android-debugging-with-windows) with a fresh pop-up. An expired code or the main page's port can cause pairing to fail. Keep the existing LinkScreen app pairing.
+
+</details>
+
+## Update LinkScreen
+
+Update both devices and keep your saved pairing. On Windows, use **Check Updates**. On Android, open **LinkScreen → Settings → Version**. Internet access is needed to check GitHub. **Offline** during an update check can happen while local Wi-Fi sharing works.
+
+You can also run the new [Windows installer](https://github.com/BOBBY0-0/LinkScreen/releases/latest/download/LinkScreen-Setup.exe) and follow the [Android installation guide](#install-on-android) again. Choose **Update** if Android recognizes the existing app. Keep your data by updating in place. After updating, start a new session from your phone.
+
+[Release notes](https://github.com/BOBBY0-0/LinkScreen/releases/latest) · [Update information used by the apps](version.json)
+
+## Check your download
+
+<details>
+<summary><strong>Compare a file with the official v5.1.4 SHA-256 checksums</strong></summary>
+
+A checksum helps detect a different or incomplete file. Only compare the same version. If a newer release is available, use its published details instead.
+
+On Windows, open **Downloads** in File Explorer. Right-click empty space and choose **Open in Terminal** if available. In PowerShell, run the line for the file you downloaded. Adjust the filename if your browser added a number.
 
 ```powershell
-adb install -r LinkScreen.apk
+Get-FileHash .\LinkScreen-Setup.exe -Algorithm SHA256
+Get-FileHash .\LinkScreen.apk -Algorithm SHA256
 ```
 
-*For existing release-signed installations, install the update in place to keep your data. Older debug builds may use a different signing certificate. Back up your data before removing a debug build.*
+**Windows installer** · 64,804,478 bytes
 
----
+```text
+F082BB87EEBBEACDE2C99F72E5470454B2E8303339FC8AB819F725D9BFE26C23
+```
 
-## First-Time Setup Checklist
+**Android APK** · 17,144,438 bytes
 
-1. Install **LinkScreen** on both your Windows PC and Android phone and connect both to the **same Wi-Fi network**.
-2. Open LinkScreen on both devices. On the phone, allow connection notifications. If you need to pair, tap **Find My PC**, compare the symbols, confirm on your phone and choose **Allow** on Windows.
-3. Tap **Connect** on your phone. The ongoing notification names the PC and includes **Disconnect**. Switching apps keeps the session active. Dismissing or blocking the notification ends LinkScreen access.
-4. For mirroring, enable **Wireless debugging** on Android. If needed, select **Pair Wireless debugging** on Windows and use the temporary code from Android. With auto-reconnect enabled, turning debugging back on during an active session restores mirroring access once the phone is reachable. Wi-Fi file sharing and PC controls can stay available while debugging is off.
-5. *(Optional)* In Windows **Controls**, run the **Browser Extension Setup Wizard** to connect **Chrome**, **Brave**, or **Opera** for YouTube/Reels and session-only tab volume control.
+```text
+ABBCFF923A200FC16B5DDB8CDCB7A4AE47833724A4FAAC7B7DBADF57937B3FAD
+```
 
----
+Compare every character. If the values differ, stop. If you suspect a security problem, contact the developer even if the values match.
 
-## Checksums (v5.1.4)
+</details>
 
-Verify downloads before installing:
+## Credits and help
 
-| File | Size | SHA-256 |
-| --- | ---: | --- |
-| `LinkScreen-Setup.exe` | `64,804,478` bytes (61.8 MB) | `F082BB87EEBBEACDE2C99F72E5470454B2E8303339FC8AB819F725D9BFE26C23` |
-| `LinkScreen.apk` | `17,144,438` bytes (16.4 MB) | `ABBCFF923A200FC16B5DDB8CDCB7A4AE47833724A4FAAC7B7DBADF57937B3FAD` |
+Created by **Bobby** · Discord `sam0_0o`
 
-**Android Release Signing Certificate (`CN=LinkScreen`):**
-- SHA-256: `39:34:FA:70:F9:9A:6C:C9:14:5C:1A:EE:55:71:17:5E:39:9D:9B:29:57:A5:7D:CA:5F:66:35:6A:E2:EB:BB:F8`
+When asking for help, include your Windows and Android versions, both LinkScreen versions and the exact message you see. Remove names, account details, network addresses, pairing codes and private notifications from screenshots.
 
----
+LinkScreen uses [scrcpy](https://github.com/Genymobile/scrcpy) under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), [CameraX](https://developer.android.com/media/camera/camerax), [ZXing](https://github.com/zxing/zxing) and [Bouncy Castle](https://www.bouncycastle.org/).
 
-## Credits & Contact
-
-Created by **Bobby** • Discord: `sam0_0o`
-
-Built on top of open-source components including [`scrcpy`](https://github.com/Genymobile/scrcpy) (Apache 2.0), Android CameraX & ZXing, and Bouncy Castle.
+This repository distributes the apps, guide and update information. The LinkScreen application source is private.
