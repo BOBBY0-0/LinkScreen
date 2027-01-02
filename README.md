@@ -41,18 +41,9 @@
 
 ## What It Looks Like
 
-<table>
-  <tr>
-    <td align="center" width="66%">
-      <img src="docs/screenshots/windows-app.png" width="100%" alt="LinkScreen on Windows 11"><br>
-      <sub><strong>Windows app</strong> — clean dark dashboard, Overview &amp; Settings tabs</sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="docs/screenshots/android-connect.png" width="210" alt="LinkScreen on Android"><br>
-      <sub><strong>Android app</strong> — one-tap connect to your PC</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/hero-showcase.png" width="100%" alt="LinkScreen showcase — Android app on the left connected over encrypted local Wi-Fi to the Windows 10/11 desktop app on the right, highlighting Quick File Share, Screen Mirroring, PC Media Controls, Notification Sync, and Zero Tracking.">
+</p>
 
 ---
 
